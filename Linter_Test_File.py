@@ -1,17 +1,15 @@
 
-import os
-import sys
-# this is test function for Linter
-def hello(name):
-    x = 10
-    unused_variable = 100
-    print("Hello "+name)
-    if x==10:
-        print("Welcome")
+def hello(name: str) -> None:
+    """Print a greeting message."""
+    print(f"Hello {name}")
+    print("Welcome")
 
-def calculate(a,b):
-    result=a+b
+
+def calculate(a: int, b: int) -> int:
+    """Return the sum of two numbers."""
+    result = a + b
     return result
 
+
 hello("World")
-calculate(5, 10)
+print(calculate(5, 10))
