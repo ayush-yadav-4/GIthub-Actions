@@ -8,6 +8,11 @@ jobs:
   code:
     runs-on: ubuntu-latest 
     steps:
+     # This will clone the code into runner
       - name: Checkout/Clone the code
         uses: actions/checkout@v7
+      - name: Install Linter
+        run: pip install ruff
+      - name: Test the code
+        run: ruf check .
     
